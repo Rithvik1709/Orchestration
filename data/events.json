@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Priya Sharma",
+    "email": "priya@acme.com",
+    "department": "Engineering",
+    "role": "Senior SWE",
+    "manager_email": "lead@acme.com",
+    "effective_date": "2026-05-15",
+    "event": "new_hire"
+  },
+  {
+    "name": "James Okafor",
+    "email": "james@acme.com",
+    "department": null,
+    "role": "Finance Analyst",
+    "manager_email": null,
+    "effective_date": "2026-05-10",
+    "event": "transfer"
+  },
+  {
+    "name": "Chen Wei",
+    "email": "chen@acme.com",
+    "department": "Sales",
+    "role": "Account Executive",
+    "manager_email": "vp@acme.com",
+    "effective_date": "2026-05-08",
+    "event": "termination"
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "Engineering": ["GitHub", "Jira", "Slack", "AWS Console", "PagerDuty"],
+  "Finance": ["SAP", "Slack", "Workday", "Concur", "DocuSign"],
+  "HR": ["Workday", "Slack", "BambooHR", "DocuSign", "LinkedIn"],
+  "Sales": ["Salesforce", "Slack", "HubSpot", "Zoom", "DocuSign"]
+}
